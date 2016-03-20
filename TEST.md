@@ -1,4 +1,4 @@
-<details open>
-  <summary>Show/Hide me</summary>
-  <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+<details>
+  <summary>AAAASD</summary>
+
 </details>
