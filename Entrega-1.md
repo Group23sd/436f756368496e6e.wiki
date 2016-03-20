@@ -11,7 +11,7 @@ El 25/3 no nos vemos con el cliente, armaremos un cuestionario para enviarselo v
 <summary>Borradores por integrante</summary>
 [Entrevista - Ramos](https://drive.google.com/file/d/0B-J15YaZig9PVTVSZ2pQbGlTZUE/view)<br/>
 [Entrevista - Laureano](https://docs.google.com/document/d/1pRtRM_Nnkuk_BqqMdGTWo8-c3GScR4KCp3LXXnWQ9-g/edit?usp=sharing)<br/>
-[Entrevista - Mc Cormack](https://drive.google.com/drive/u/0/my-drive)<br/>
+[Entrevista - Mc Cormack](https://drive.google.com/file/d/0B-hQfaSshOalTE9Yd0FpVlBKczg/view?usp=sharing)<br/>
 </details>
 
 <details>
