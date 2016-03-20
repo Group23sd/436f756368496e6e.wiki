@@ -8,6 +8,13 @@ Aquí iremos actualizando y subiendo toda la documentación e información que v
 </details>
 
 
+<details>
+<summary>Entrevista en limpio.</summary>
+Resumen de la información escrita de los tres integrantes.<br/>
+
+</details>
+
+
 
 
 
