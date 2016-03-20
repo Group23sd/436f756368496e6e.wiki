@@ -1,0 +1,1 @@
+Documentación pertinente a la Entrega 1.
