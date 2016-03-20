@@ -4,8 +4,6 @@ Aquí iremos actualizando y subiendo toda la documentación e información que v
 
 <details>
 <summary>Borradores por integrante</summary>
-[Entrevista - Lanatta]()<br/>
-[Entrevista - Mc Cormack]()<br/>
 [Entrevista - Ramos](https://drive.google.com/file/d/0B-J15YaZig9PVTVSZ2pQbGlTZUE/view)<br/>
 </details>
 
