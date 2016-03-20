@@ -9,7 +9,7 @@ Tuvimos la entrevista con Ariel. Despues de la misma nos reunimos para sacar con
 El 25/3 no nos vemos con el cliente, armaremos un cuestionario para enviarselo via mail.
 <details>
 <summary>Borradores</summary>
-[Entrevista - Ramos](https://drive.google.com/file/d/0B-J15YaZig9PVTVSZ2pQbGlTZUE/view)  
+[Entrevista - Ramos](https://docs.google.com/document/d/1TBQwVfEfyd-E1RgOmTR9Sl5SUO2a7R6rMrMwVFuRro4/edit?usp=sharing)  
 [Entrevista - Laureano](https://docs.google.com/document/d/1pRtRM_Nnkuk_BqqMdGTWo8-c3GScR4KCp3LXXnWQ9-g/edit?usp=sharing)  
 [Entrevista - Mc Cormack](https://drive.google.com/file/d/0B-hQfaSshOalTE9Yd0FpVlBKczg/view?usp=sharing)  
 </details>
