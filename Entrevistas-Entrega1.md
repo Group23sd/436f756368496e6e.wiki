@@ -3,9 +3,10 @@ Aquí iremos actualizando y subiendo toda la documentación e información que v
 # Entrevista 18/3
 
 <details>
-<summary>Borradores</summary>
+<summary>Borradores por integrante</summary>
+[Entrevista - Lanatta]()<br/>
+[Entrevista - Mc Cormack]()<br/>
 [Entrevista - Ramos](https://drive.google.com/file/d/0B-J15YaZig9PVTVSZ2pQbGlTZUE/view)<br/>
-test
 </details>
 
 
