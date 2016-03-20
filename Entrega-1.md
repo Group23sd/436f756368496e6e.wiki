@@ -8,15 +8,10 @@ Despues de reunirnos durante la semana, armamos una seria de preguntas para la p
 Tuvimos la entrevista con Ariel. Despues de la misma nos reunimos para sacar conclusiones y quedamos en transcribir las respuestas/ideas que cada uno anoto y con eso armar el documento final.<br/>
 El 25/3 no nos vemos con el cliente, armaremos un cuestionario para enviarselo via mail.
 <details>
-<summary>Borradores por integrante</summary>
+<summary>Borradores</summary>
 [Entrevista - Ramos](https://drive.google.com/file/d/0B-J15YaZig9PVTVSZ2pQbGlTZUE/view)<br/>
 [Entrevista - Laureano](https://docs.google.com/document/d/1pRtRM_Nnkuk_BqqMdGTWo8-c3GScR4KCp3LXXnWQ9-g/edit?usp=sharing)<br/>
 [Entrevista - Mc Cormack](https://drive.google.com/file/d/0B-hQfaSshOalTE9Yd0FpVlBKczg/view?usp=sharing)<br/>
-</details>
-
-<details>
-<summary>Entrevista en limpio.</summary>
-Resumen de la información escrita de los tres integrantes.<br/>
 </details>
 
 
