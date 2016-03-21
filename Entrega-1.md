@@ -1,8 +1,7 @@
 Aquí iremos actualizando y subiendo toda la documentación e información que vayamos recogiendo a lo largo de la primera entrega, este material es complementario ya que aquí no se guardarán ni tendran validez los documentos que deberán entregarse al ayudante.
 
 # 17/3
-Despues de reunirnos durante la semana, armamos una seria de preguntas para la primer entrevista con el cliente.  
-[Preguntas](https://docs.google.com/document/d/1KsS9-R3UpumxG1HG_ErUZSR0LdAjS7VLSxc5Wa313rA/edit?usp=sharing)
+Despues de reunirnos durante la semana, armamos una serie de [preguntas](https://docs.google.com/document/d/1KsS9-R3UpumxG1HG_ErUZSR0LdAjS7VLSxc5Wa313rA/edit?usp=sharing) para la primer entrevista con el cliente.  
 
 # 18/3
 Tuvimos la entrevista con Ariel. Despues de la misma nos reunimos para sacar conclusiones y quedamos en transcribir las respuestas/ideas que cada uno anoto y con eso armar el documento final.  
@@ -14,10 +13,5 @@ El 25/3 no nos vemos con el cliente, armaremos un cuestionario para enviarselo v
 [Entrevista - Mc Cormack](https://drive.google.com/file/d/0B-hQfaSshOalTE9Yd0FpVlBKczg/view?usp=sharing)  
 </details>
 
-
-
-
-
-
-
-
+# 21/3
+Empezamos a preparar el [cuestionario](https://docs.google.com/document/d/12917FW7nGgR9_LHysZLQR3iBCGDOo5lxoybP7gi8vcI/edit?usp=sharing) para esta semana.  
