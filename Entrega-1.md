@@ -14,4 +14,7 @@ El 25/3 no nos vemos con el cliente, armaremos un cuestionario para enviarselo v
 </details>
 
 # 21/3
-Empezamos a preparar el [cuestionario](https://docs.google.com/document/d/12917FW7nGgR9_LHysZLQR3iBCGDOo5lxoybP7gi8vcI/edit?usp=sharing) para esta semana.  
+Empezamos a preparar la [entrevista](https://docs.google.com/document/d/12917FW7nGgR9_LHysZLQR3iBCGDOo5lxoybP7gi8vcI/edit?usp=sharing) para esta semana.
+
+# 25/3
+Le mandamos al cliente un mail con las [preguntas](https://docs.google.com/document/d/12917FW7nGgR9_LHysZLQR3iBCGDOo5lxoybP7gi8vcI/edit?usp=sharing) de la semana.
