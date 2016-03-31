@@ -18,3 +18,6 @@ Empezamos a preparar la [entrevista](https://docs.google.com/document/d/12917FW7
 
 # 25/3
 Le mandamos al cliente un mail con las [preguntas](https://docs.google.com/document/d/12917FW7nGgR9_LHysZLQR3iBCGDOo5lxoybP7gi8vcI/edit?usp=sharing) de la semana.
+
+# 30/3
+Evaluamos las respuestas de la segunda entrevista y preparamos las [preguntas](https://docs.google.com/document/d/1H-FHerCnmgA_ggBbdI14iv7NN4Y4rXYMN2RWm8lhfz0/edit?usp=sharing) para la tercera.
