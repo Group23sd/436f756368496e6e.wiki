@@ -27,6 +27,6 @@ Tuvimos la tercera entrevista con el cliente. Cuando terminamos, nos reunimos un
 <details>
 <summary>Borradores</summary>
 [Entrevista - Ramos](http://)  
-[Entrevista - Laureano](http://)  
+[Entrevista - Laureano](https://docs.google.com/document/d/1qNzJb97JVX_tPyuie7A_HAGxkP7c1Oi81jM_Wk4r0Tk/edit?usp=sharing)  
 [Entrevista - Mc Cormack](http://)  
 </details>
