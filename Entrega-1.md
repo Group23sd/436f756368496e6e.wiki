@@ -21,3 +21,12 @@ Le mandamos al cliente un mail con las [preguntas](https://docs.google.com/docum
 
 # 30/3
 Evaluamos las respuestas de la segunda entrevista y preparamos las [preguntas](https://docs.google.com/document/d/1H-FHerCnmgA_ggBbdI14iv7NN4Y4rXYMN2RWm8lhfz0/edit?usp=sharing) para la tercera.
+
+# 1/4
+Tuvimos la tercera entrevista con el cliente. Cuando terminamos, nos reunimos unos minutos para sacar conclusiones. Pasaremos las notas que tomó cada uno en limpio para así armar el documento de la entrevista y durante estos días, con toda la información que obtuvimos, hacer el documento de especificación de requerimientos.
+<details>
+<summary>Borradores</summary>
+[Entrevista - Ramos](http://)  
+[Entrevista - Laureano](http://)  
+[Entrevista - Mc Cormack](http://)  
+</details>
