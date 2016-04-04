@@ -1,4 +1,4 @@
-Aquí iremos actualizando y subiendo toda la documentación e información que vayamos recogiendo a lo largo de la primera entrega, este material es complementario ya que aquí no se guardarán ni tendran validez los documentos que deberán entregarse al ayudante.
+Aquí iremos actualizando y subiendo toda la documentación e información que vayamos recogiendo a lo largo de la primera entrega. Este material es complementario ya que aquí no se guardarán ni tendran validez los documentos que deberán entregarse al ayudante.
 
 # 17/3
 Despues de reunirnos durante la semana, armamos una serie de [preguntas](https://docs.google.com/document/d/1KsS9-R3UpumxG1HG_ErUZSR0LdAjS7VLSxc5Wa313rA/edit?usp=sharing) para la primer entrevista con el cliente.  
