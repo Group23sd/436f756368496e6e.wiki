@@ -1,4 +1,4 @@
-Aquí iremos actualizando y subiendo toda la documentación e información que vayamos recogiendo a lo largo de la primera entrega. Este material es complementario ya que aquí no se guardarán ni tendran validez los documentos que deberán entregarse al ayudante.
+lAquí iremos actualizando y subiendo toda la documentación e información que vayamos recogiendo a lo largo de la primera entrega. Este material es complementario ya que aquí no se guardarán ni tendran validez los documentos que deberán entregarse al ayudante.
 
 # 17/3
 Despues de reunirnos durante la semana, armamos una serie de [preguntas](https://docs.google.com/document/d/1KsS9-R3UpumxG1HG_ErUZSR0LdAjS7VLSxc5Wa313rA/edit?usp=sharing) para la primer entrevista con el cliente.  
@@ -26,7 +26,7 @@ Evaluamos las respuestas de la segunda entrevista y preparamos las [preguntas](h
 Tuvimos la tercera entrevista con el cliente. Cuando terminamos, nos reunimos unos minutos para sacar conclusiones. Pasaremos las notas que tomó cada uno en limpio para así armar el documento de la entrevista y durante estos días, con toda la información que obtuvimos, hacer el documento de especificación de requerimientos.
 <details>
 <summary>Borradores</summary>
-[Entrevista - Ramos](http://)  
+[Entrevista - Ramos](https://drive.google.com/open?id=0B-J15YaZig9PaXJQNkVvNkcwX0U)  
 [Entrevista - Laureano](https://docs.google.com/document/d/1qNzJb97JVX_tPyuie7A_HAGxkP7c1Oi81jM_Wk4r0Tk/edit?usp=sharing)  
 [Entrevista - Mc Cormack](http://docs.google.com/document/d/1AwnEZlS11HV5qvjRXmnbh7KT382HZlUTbNJAeO6g1vI/edit?usp=sharing)  
 </details>
