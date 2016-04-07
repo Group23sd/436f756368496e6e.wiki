@@ -1,2 +1,2 @@
-Documentación pertinente a la Entrega 2.
+Documentación correspondiente a la Entrega 2.
 
