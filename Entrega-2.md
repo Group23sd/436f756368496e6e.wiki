@@ -5,3 +5,7 @@ Empezamos a preparar las [preguntas](https://docs.google.com/document/d/1w_FnP39
 
 # 8/4
 Hoy tuvimos la consulta con Ariel y Rocio. Despejamos dudas que habían quedado de la última vez que nos vimos. Empezamos a hacer el diseño de datos y las pruebas de aceptación para las historias de usuario.
+
+# 13/4
+Hoy nos juntamos para discutir las historias de usuario y las distintas aproximacinoes del modelado de datos que tenemos hasta el momento.  
+También recibimos la corrección de la primera entrega. Después de hacer una primera lectura, coincidimos en la necesidad de repasar, este viernes, varios puntos en los encontramos contradicciones y ambigüedades a lo largo de todas las consultas, y que condicionan la documentación que tenemos que entregar el jueves 21.
