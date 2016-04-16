@@ -9,3 +9,6 @@ Hoy tuvimos la consulta con Ariel y Rocio. Despejamos dudas que habían quedado 
 # 13/4
 Hoy nos juntamos para discutir las historias de usuario y las distintas aproximacinoes del modelado de datos que tenemos hasta el momento.  
 También recibimos la corrección de la primera entrega. Después de hacer una primera lectura, coincidimos en la necesidad de repasar, este viernes, varios puntos en los encontramos contradicciones y ambigüedades a lo largo de todas las consultas, y que condicionan la documentación que tenemos que entregar el jueves 21.
+
+# 15/4
+Hoy tuvimos la entrevista con Rocio. Le mostramos dos modelos de datos sobre los que hizo correcciones y sugerencias. Hablamos sobre la corrección de la primera entrega y nos sacamos muchas dudas que se habían ido acumulando durante las últimas semanas. Quedamos en mandarle un mail a Ariel (será mañana temprano) para que pueda ver los DER y hacerle algunas preguntas antes de la entrega del jueves 21.
