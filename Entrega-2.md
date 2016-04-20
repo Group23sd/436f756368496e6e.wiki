@@ -12,3 +12,4 @@ También recibimos la corrección de la primera entrega. Después de hacer una p
 
 # 15/4
 Hoy tuvimos la entrevista con Rocio. Le mostramos dos modelos de datos sobre los que hizo correcciones y sugerencias. Hablamos sobre la corrección de la primera entrega y nos sacamos muchas dudas que se habían ido acumulando durante las últimas semanas. Quedamos en mandarle un mail a Ariel (será mañana temprano) para que pueda ver los DER y hacerle algunas preguntas antes de la entrega del jueves 21.
+[Estas](https://docs.google.com/document/d/1v7lw3lGSr3S6v_JjzvPeuvS1mU-jWuvH3lVrYpaHP78/edit?usp=sharing) fueron algunas de las preguntas que hicimos para de despejar dudas.
