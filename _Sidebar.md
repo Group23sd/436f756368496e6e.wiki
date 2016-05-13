@@ -5,3 +5,4 @@
   * [Documentación Entrega 2](https://github.com/Group23sd/CouchInn/wiki/Documentaci%C3%B3n-Entrega-2)
 * [Entrega 3](https://github.com/Group23sd/CouchInn/wiki/Entrega-3)
   * [Documentación Entrega 3](https://github.com/Group23sd/CouchInn/wiki/Documentaci%C3%B3n--Entrega-3)
+* [Entrega 4] (https://github.com/Group23sd/CouchInn/wiki/Entrega-4)
