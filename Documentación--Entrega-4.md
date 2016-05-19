@@ -1,1 +1,1 @@
-Documentación correspondiente a la cuarta entrega.
+Documentación correspondiente a la Entrega 4.
