@@ -6,6 +6,6 @@ En la siguiente [tabla](https://docs.google.com/document/d/1hthEuXOJGEEX6iXEIE1j
 
 #23/5
 En el día de hoy, como Scrum Master, asigne cada una de las tareas a los distintos desarrolladores, quedando repartidas de la siguiente manera:
-* Esteban Ramos: ABM de tipos de couch , listar tipos de couch.
+* Esteban Ramos: ABM de tipos de couch , listar tipos de couch, pagar para ser premium.
 * Laureano Lanatta: Crear cuenta usuario , iniciar sesión, cerrar sesión, recuperar contraseña, editar perfil de usuario.
-* Nicolás Mc Cormack: Listar couch's, mostrar detalles de un couch, pagar para ser premium, backend.
+* Nicolás Mc Cormack: Listar couch's, mostrar detalles de un couch, backend.
