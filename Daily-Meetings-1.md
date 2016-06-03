@@ -25,3 +25,8 @@ Laureano Lanatta, dijo que hizó las historias de inicio/cierre de sesión y arm
 
 #30/5
 Hoy nos juntamos un lapso de tiempo bastante corto porque no teníamos coincidencias en los horarios. En este rato pudimos despejar dudas que teníamos en en los códigos y mostramos lo que cada uno hizo hasta la fecha, a pesar de estar subido al repositorio. Acordamos en hacer una mejor reunión el miércoles.
+
+#1/6
+En la reunión programada para hoy repasamos todo lo que desarrollamos hasta el momento. Vimos porque razón ciertos códigos no funcionaban de la manera deseada y arreglamos dichos incovenientes. 
+Discutimos y tratamos de llegar a un concenso general de como será la interfaz del home del sitio (barra de navegación, ubicación del buscador de couch's, theme de bootstrap a utilizar). 
+Tratamos de hacer funcionar el sitio acorde a la funcionalidad desarrollada. Acordamos en cargar la base de datos lo más pronto posible para poder tener una mejor visión del comportamiento del sistema antes de la demo del sábado.
