@@ -9,3 +9,5 @@
   * [Documentación](https://github.com/Group23sd/436f756368496e6e/wiki/Documentaci%C3%B3n--Entrega-4)
 * [Sprint 1](https://github.com/Group23sd/436f756368496e6e/wiki/Sprint-1)
   * [Daily Meetings](https://github.com/Group23sd/436f756368496e6e/wiki/Daily-Meetings-1)
+* [Sprint 2](https://github.com/Group23sd/436f756368496e6e/wiki/Sprint-1)
+  * [Daily Meetings](https://github.com/Group23sd/436f756368496e6e/wiki/Daily-Meetings-2)
