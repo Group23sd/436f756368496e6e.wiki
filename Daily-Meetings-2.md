@@ -1,0 +1,2 @@
+# 10/06
+Nos reunimos con el cliente para planificar las historias de usuario, las cuales se llegaron a decidir dos (2) entre los miembros presentes. A pesar de la ausencia de uno de los miembros del grupo, se le puso un peso a las demás historias, esperando a poder armar una planificación final en los próximos días.
