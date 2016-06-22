@@ -13,10 +13,12 @@ Se dividieron las historias de usuario de acuerdo al peso de cada una (alrededor
 
 # 15/06
 
-Se discutió las problemáticas que habia con la diferencia del sistema de cada uno, ya que los tres miembros teníamos sistemas diferentes. Se logró llegar a un acuerdo para tener el sistema al día aprovechando al máximo la plataforma de GitHub (Un pull al final del día del trabajo de cada uno, y al comenzar otro un merge con master).
+Se discutió las problemáticas que habia con la diferencias del sistema de cada uno, ya que los tres miembros teníamos sistemas diferentes. Se logró llegar a un acuerdo para tener el sistema al día aprovechando al máximo la plataforma de GitHub (Un pull al final del día del trabajo de cada uno, y al comenzar otro un merge con master).
 *Además, comentamos con qué iba a trabajar cada uno durante la semana: 
 * **Nicolas Mc Cormack:** Se propuso actualizar su sistema para estar al dia, modificar una de sus historias para complentarse con una de Esteban Ramos y arrancar a realizar la historia "Agregar Couch".
 * **Laureanos Lanatta:** Por su parte, comenzó con las historias de buscar couch y listar mis tipos de couch.
 * **Esteban Ramos:** Además de finalmente adapartarse con la plataforma de GitHub (utilizando su aplicación de escritorio ya que hasta hoy en dia no la estaba utilizando), comenzó con la historia "Hacer Reserva" la cual necesitaria de un par de modificaciones de la historia de Mc Cormack, "Listar Couches".
 
 # 22/06
+
+Me reuní con el integrante Laureano Lanatta debido a que Nicolás Mc Cormack tenía imposibilidades con el horarios. Discutimos en qué estaba trabajando cada uno y lo que le faltaba pulir y terminar para esta Demo. Lanatta dijo que iba a terminar el buscador y el listado de Couches mientras que Ramos iba a empezar con "Aceptar" y "Rechazar" Reserva.
