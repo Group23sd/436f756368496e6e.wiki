@@ -18,3 +18,5 @@ Se discutió las problemáticas que habia con la diferencia del sistema de cada 
 * **Nicolas Mc Cormack:** se propuso actualizar su sistema para estar al dia, modificar una de sus historias para complentarse con una de Esteban Ramos y arrancar a realizar la historia "Hacer Reserva".
 * **Laureanos Lanatta:** Por su parte, comenzó con las historias de buscar couch y listar mis tipos de couch.
 * **Esteban Ramos:** Además de finalmente adapartarse con la plataforma de GitHub (utilizando su aplicación de escritorio ya que hasta hoy en dia no la estaba utilizando), comenzó con la historia "Hacer Reserva" la cual necesitaria de un par de modificaciones de la historia de Mc Cormack, "Listar Couches".
+
+# 22/06
