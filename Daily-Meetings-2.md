@@ -22,3 +22,5 @@ Se discutió las problemáticas que habia con la diferencias del sistema de cada
 # 22/06
 
 Me reuní con el integrante Laureano Lanatta debido a que Nicolás Mc Cormack tenía imposibilidades con el horarios. Discutimos en qué estaba trabajando cada uno y lo que le faltaba pulir y terminar para esta Demo. Lanatta dijo que iba a terminar el buscador y el listado de Couches mientras que Ramos iba a empezar con "Aceptar" y "Rechazar" Reserva.
+
+# 24/06
