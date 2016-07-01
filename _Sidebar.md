@@ -11,3 +11,5 @@
   * [Daily Meetings](https://github.com/Group23sd/436f756368496e6e/wiki/Daily-Meetings-1)
 * [Sprint 2](https://github.com/Group23sd/436f756368496e6e/wiki/Sprint-2)
   * [Daily Meetings](https://github.com/Group23sd/436f756368496e6e/wiki/Daily-Meetings-2)
+* [Sprint 3](https://github.com/Group23sd/436f756368496e6e/wiki/Sprint-3)
+  * [Daily Meetings](https://github.com/Group23sd/436f756368496e6e/wiki/Daily-Meetings-3)
