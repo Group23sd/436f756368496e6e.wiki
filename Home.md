@@ -5,6 +5,6 @@ Actualmente CouchInn se presenta a los usuarios a través de un blog que es admi
 # Nosotros
 * Ariel Sobrado _(Product Owner)_
 * Rocio Muñoz _(Product Owner)_
-* Laureano Lanatta _(Developer)_
+* Laureano Lanatta _(Scrum Master)_
 * Nicolas Mc Cormack _(Developer)_
-* Esteban Ramos _(Scrum Master)_
+* Esteban Ramos _(Developer)_
