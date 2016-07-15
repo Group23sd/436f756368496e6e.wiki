@@ -23,3 +23,10 @@ Nicolás estuvo haciendo el listado de puntajes y comentarios, y estaba empezand
 Esteban terminó las historias que habían quedado del sprint anterior y empezó con las historias de los listados de ganancias y solicitudes aceptadas.  
 Laureano terminó las historias para ver un listado de couches visitados, cambiar el porcentaje de comisión de CI y cambiar el precio para ser Premium.  
 Finalmente, la fecha de la demo se terminó adelantando al viernes 15/7.
+
+# 15/7
+
+Esteban terminó el listado de ganancias entre dos fechas y el listado de solicitudes aceptadas.  
+Nicolas terminó las historias para los usuarios puedan hacer preguntas y los dueños de los couches las respondan. Tambien terminó de hacer el listado de puntajes y comentarios de un couch y la página con información acerca del sitio.  
+Laureano arregló algunos bugs del sitio y la base de datos.  
+Se terminaron de hacer los últimos ajustes y el sistema está listo para ser entregado y evaluado.
